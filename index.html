@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>СТО, Шиномонтаж на Московском шоссе, 78Г · Ульяновск – запись по телефону</title>
+<meta name="description" content="СТО и шиномонтаж на Московском шоссе, 78Г, Ульяновск: диагностика 500 ₽, СТО и шиномонтаж 200 ₽, запись по телефону. Пн–Пт 09:00–19:00, Сб 10:00–17:00. Рейтинг 5,0 и 37 отзывов на Яндекс.Картах.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="СТО, Шиномонтаж">
+<meta property="og:title" content="Шиномонтаж и СТО в Ульяновске – запись по телефону">
+<meta property="og:description" content="Позвоните и договоритесь о времени: Московское шоссе, 78Г. Диагностика 500 ₽, СТО и шиномонтаж 200 ₽.">
+<meta property="og:url" content="https://sita-studio.github.io/shinomontazh-sto-demo/">
+<meta property="og:image" content="https://sita-studio.github.io/shinomontazh-sto-demo/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-b.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/unbounded-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-cyrillic.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2711%27 fill=%27none%27 stroke=%27%23cfdae6%27 stroke-width=%276%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* ---- тема: шесть цветов, два шрифта --------------------------------- */
+  .v-page {
+    --v-canvas: #0a0e14; --v-surface: #131a24;
+    --v-ink: #eef2f6; --v-ink-soft: #95a3b3;
+    --v-accent: #cfdae6; --v-accent-ink: #0a0e14;
+    --v-font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+    --v-font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 3 6 12;
+  }
+
+  /* ---- шапка: при скролле подложка, чтобы текст не просвечивал ----------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
+    background: linear-gradient(to bottom, rgb(10 14 20 / .85), rgb(10 14 20 / 0));
+    transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar.is-scrolled { background: rgb(10 14 20 / .78); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-sm); letter-spacing: .02em; text-decoration: none;
+    display: inline-flex; align-items: center; gap: .55em; min-height: 44px; white-space: nowrap; }
+  .bar__mark i { width: .9em; height: .9em; border-radius: 50%; border: .22em solid var(--v-accent); display: inline-block; flex: none; }
+  .bar__mark-short { display: none; }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  @media (max-width: 700px) {
+    .bar__tel { display: none; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .8rem; }
+    .bar__right { gap: var(--v-2); }
+    .bar__mark { font-size: .85rem; }
+  }
+  @media (max-width: 520px) {
+    .bar__mark-long { display: none; }
+    .bar__mark-short { display: inline; }
+  }
+  @media (max-width: 860px) { .bar.is-scrolled { background: rgb(10 14 20 / .96); } }
+
+  /* ---- hero Б: шторка «ворота открываются» -------------------------------- */
+  /* Нижний слой – фасад с закрытыми воротами, верхний – бокс изнутри: при прокрутке
+     шторка поднимается снизу вверх, и вместо фасада открывается бокс. */
+  .hero__layer { overflow: hidden; }
+  .hero__layer picture { display: block; width: 100%; height: 100%; }
+  .hero__layer img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; max-width: none; }
+  .hero__shut { z-index: 1; }
+  .hero__gate { z-index: 2; }
+  .hero__shut img { object-position: 50% 52%; }
+  .hero__gate img { object-position: 50% 55%; }
+  /* текст слева вверху: на фасаде и на боксе под ним тёмная вуаль слева и сверху */
+  .hero__veil { background:
+    linear-gradient(to right, rgb(6 10 15 / .95) 0%, rgb(6 10 15 / .82) 34%, rgb(6 10 15 / .42) 60%, rgb(6 10 15 / .10) 84%, transparent 100%),
+    linear-gradient(to bottom, rgb(6 10 15 / .72) 0%, rgb(6 10 15 / .22) 26%, transparent 44%),
+    linear-gradient(to top, rgb(6 10 15 / .82) 0%, transparent 26%); }
+  .hero__lead { left: var(--v-gutter); top: clamp(6.2rem, 16vh, 10rem); bottom: auto; max-width: min(44rem, 88vw); }
+  .hero__lead .v-display--xl { font-size: clamp(2.2rem, 1.25rem + 3.5vw, 4.6rem); line-height: .98; text-wrap: balance; }
+  .hero__lead .v-lede { margin-top: var(--v-5); color: var(--v-ink); opacity: .92; max-width: 38rem; font-size: clamp(1rem, .9rem + .45vw, 1.3rem); }
+  .hero__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); margin-top: var(--v-6); }
+  .hero__badge { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(6.2rem, 16vh, 10rem); display: grid; gap: .35rem; justify-items: end;
+    text-align: right; padding: var(--v-3) var(--v-4); border-radius: var(--v-radius); background: rgb(10 14 20 / .62);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--v-edge), var(--v-e1); max-width: 19rem; }
+  .hero__badge b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); letter-spacing: var(--v-track-normal); line-height: 1.35; }
+  .hero__badge span { font-size: var(--v-t-xs); color: var(--v-ink-soft); line-height: 1.45; }
+  @media (max-width: 860px) {
+    .hero__lead { top: clamp(5.4rem, 13vh, 8rem); right: var(--v-gutter); max-width: none; }
+    .hero__lead .v-display--xl { font-size: clamp(1.85rem, 1.1rem + 4.2vw, 3rem); }
+    .hero__lead .v-lede { font-size: var(--v-t-sm); margin-top: var(--v-4); max-width: 32rem; }
+    .hero__badge { display: none; }
+    .hero__veil { background:
+      linear-gradient(to bottom, rgb(6 10 15 / .94) 0%, rgb(6 10 15 / .82) 30%, rgb(6 10 15 / .46) 58%, rgb(6 10 15 / .22) 78%, rgb(6 10 15 / .40) 100%); }
+    .hero__shut img { object-position: 52% 50%; }
+    .hero__gate img { object-position: 50% 60%; }
+  }
+  @media (max-width: 600px) {
+    .hero__lead .v-display--xl { font-size: clamp(1.7rem, 1.05rem + 3.1vw, 2.15rem); }
+    .hero__lead .v-lede { font-size: .9rem; line-height: 1.5; }
+    .hero__cta { margin-top: var(--v-5); }
+  }
+
+  /* ---- фирменный ход: сезонная шкала ------------------------------------- */
+  .season { display: grid; grid-template-rows: 1fr auto auto; grid-template-columns: 1.3fr 1fr; column-gap: var(--v-8); height: 100%;
+    padding: clamp(4rem, 12vh, 7rem) var(--v-gutter) clamp(3rem, 12vh, 8rem); }
+  .season__copy { align-self: center; display: grid; max-width: 40rem; }
+  .season__copy > div { grid-area: 1 / 1; }
+  .season__copy .v-display { margin-bottom: var(--v-4); }
+  .season__copy .v-body { color: var(--v-ink-soft); max-width: 36rem; }
+  .season__copy .v-body b { color: var(--v-ink); font-weight: 600; }
+  .season__thr { align-self: center; justify-self: end; text-align: right; }
+  .season__thr .big { font-family: var(--v-font-display); font-weight: 700; font-size: clamp(5rem, 12vw, 11rem); line-height: .9; letter-spacing: -.04em;
+    color: transparent; -webkit-text-stroke: 2px rgb(207 218 230 / .6); display: block; }
+  .season__thr .v-label { display: block; margin-top: var(--v-3); }
+  .season .scale { grid-column: 1 / -1; }
+  .season__after { grid-column: 1 / -1; padding-top: var(--v-5); display: flex; justify-content: flex-end; }
+  .scale { position: relative; height: 6.6rem; --edge: 5.556%; }
+  .scale__line { position: absolute; left: var(--edge); right: var(--edge); top: 2.25rem; height: 1px; background: var(--v-hair-strong); }
+  .scale__fill { position: absolute; left: var(--edge); top: 2.25rem; height: 1px; background: var(--v-accent); width: calc(var(--v-p, 0) * (100% - 2 * var(--edge))); }
+  .scale__months { display: grid; grid-template-columns: repeat(9, 1fr); position: absolute; inset: 0; }
+  .scale__months li { position: relative; padding-top: 4.1rem; text-align: center; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); transition: color .3s; }
+  .scale__months li::before { content: ""; position: absolute; left: 50%; top: 1.75rem; width: 1px; height: 1rem; background: var(--v-hair-strong); }
+  .scale__months li::after { content: attr(data-m); }
+  .scale__months li.is-past { color: var(--v-ink); }
+  .scale__months li.is-past::before { background: var(--v-accent); }
+  .scale__mark { position: absolute; top: 2.25rem; left: calc(var(--edge) + var(--v-p, 0) * (100% - 2 * var(--edge))); width: 2.6rem; height: 2.6rem; margin: -1.3rem 0 0 -1.3rem;
+    border-radius: 50%; border: .45rem solid var(--v-accent); background: var(--v-canvas);
+    box-shadow: 0 0 0 .35rem var(--v-canvas), 0 8px 24px rgb(207 218 230 / .30);
+    transform: rotate(calc(var(--v-p, 0) * 720deg)); }
+  .scale__mark::after { content: ""; position: absolute; inset: .3rem; border-radius: 50%; border: 1px dashed rgb(207 218 230 / .6); }
+  @media (max-width: 860px) {
+    .season { grid-template-columns: 1fr; grid-template-rows: 1fr auto auto auto; padding: clamp(4rem, 10vh, 6rem) var(--v-gutter) clamp(2rem, 6vh, 4rem); }
+    .season__thr { justify-self: start; text-align: left; align-self: end; padding-bottom: var(--v-4); display: flex; align-items: baseline; gap: var(--v-4); flex-wrap: wrap; }
+    .season__thr .big { font-size: clamp(3rem, 18vw, 5rem); }
+    .season__thr .v-label { margin-top: 0; max-width: 12rem; line-height: 1.35; }
+    .scale__months li { font-size: .75rem; letter-spacing: .02em; }
+    .scale__months li::after { content: attr(data-s); }
+    .season__after { justify-content: flex-start; padding-top: var(--v-4); }
+  }
+
+  /* ---- услуги: таблица работ + строки, не карточки ------------------------ */
+  .services { display: grid; grid-template-columns: 1.3fr .9fr; gap: var(--v-9); align-items: start; }
+  .services__seg { color: var(--v-ink); font-weight: 600; }
+  .tariff { display: grid; border-top: 1px solid var(--v-hair-strong); }
+  .tariff__row { display: grid; grid-template-columns: minmax(8.5rem, 1fr) minmax(0, 1.55fr) auto; gap: var(--v-4); align-items: baseline; padding: var(--v-4) 0; border-bottom: 1px solid var(--v-hair); }
+  .tariff__row--head { padding: var(--v-3) 0; }
+  .tariff__row--head span { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); font-family: var(--v-font-text); font-weight: 500; }
+  .tariff__row > span:first-child { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-base); letter-spacing: var(--v-track-normal); }
+  .tariff__row .what { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 42ch; }
+  .tariff__row .price { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-base); color: var(--v-accent); white-space: nowrap; text-align: right; }
+  .tariff__row .none { color: var(--v-ink-soft); }
+  .services__incl { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 60ch; }
+  .services__incl b { color: var(--v-ink); font-weight: 600; }
+  .services__list li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-2) var(--v-6); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); }
+  .services__list li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .services__list h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: var(--v-track-normal); }
+  .services__list p { grid-column: 1; color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 46ch; }
+  .services__list .price { grid-row: 1 / span 2; grid-column: 2; align-self: start; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); color: var(--v-accent); white-space: nowrap; text-align: right; }
+  .services__list .price small { display: block; font-family: var(--v-font-text); font-weight: 500; font-size: var(--v-t-xs); color: var(--v-ink-soft); letter-spacing: 0; }
+  .services__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2), var(--v-edge); aspect-ratio: 3 / 4; position: sticky; top: var(--v-8); }
+  .services__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .services__fig figcaption { position: absolute; left: var(--v-5); bottom: var(--v-5); right: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink); z-index: 1; }
+  .services__fig::after { content: ""; position: absolute; inset: auto 0 0 0; height: 55%; background: linear-gradient(to top, rgb(0 0 0 / .85), rgb(0 0 0 / .4) 50%, transparent); }
+  @media (max-width: 860px) {
+    .services { grid-template-columns: 1fr; gap: var(--v-7); }
+    .services__fig { aspect-ratio: 4 / 3; position: static; }
+    .tariff__row { grid-template-columns: 1fr auto; gap: var(--v-1) var(--v-4); }
+    .tariff__row--head { display: none; }
+    .tariff__row .what { grid-column: 1 / -1; grid-row: 2; }
+    .tariff__row .price { grid-column: 2; grid-row: 1; }
+    .tariff__row .price, .tariff__row > span:first-child { font-size: var(--v-t-sm); }
+    .services__list li { grid-template-columns: 1fr; gap: var(--v-1); }
+    .services__list .price { grid-row: auto; grid-column: 1; font-size: var(--v-t-base); text-align: left; }
+  }
+
+  /* ---- как проходит: сцена с шагами --------------------------------------- */
+  .steps__img img { width: 112%; height: 112%; left: -6%; top: -6%; object-fit: cover; }
+  .steps__copy { max-width: 46rem; }
+  .steps__copy .v-display--lg { font-size: clamp(2rem, 1.3rem + 3vw, 4rem); }
+  .steps__copy .v-label { display: block; margin-bottom: var(--v-3); color: var(--v-accent); }
+  .steps__copy .v-display { text-wrap: balance; }
+  @media (max-width: 860px) { .steps__img img { object-position: 58% 50%; } }
+
+  /* ---- отзывы с Яндекс.Карт: слоты под настоящие ---------------------------- */
+  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .reviews__rating { display: flex; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); flex-wrap: wrap; }
+  .reviews__rating a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  .reviews__num { font-family: var(--v-font-display); font-size: var(--v-t-2xl); line-height: 1; }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-size: var(--v-t-lg); line-height: 1.4; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  .reviews__fact { margin-top: var(--v-7); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__fact b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } }
+
+  /* ---- гарантии / что отмечают клиенты -------------------------------------- */
+  .promise { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-8); align-items: center; }
+  .promise__facts li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .promise__facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .promise__facts strong { font-weight: 600; }
+  .promise__facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .promise__fig { border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 16 / 10; box-shadow: var(--v-e2);
+    background: radial-gradient(60% 60% at 50% 44%, rgb(207 218 230 / .12), transparent 72%), var(--v-surface); }
+  .promise__fig img { width: 100%; height: 100%; object-fit: contain; padding: var(--v-6); }
+  @media (max-width: 860px) { .promise { grid-template-columns: 1fr; } .promise__fig { display: none; } }
+
+  /* ---- финал: запись по телефону ---------------------------------------------- */
+  .close { min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding: clamp(6rem, 14vh, 9rem) var(--v-gutter) 0;
+    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), rgb(207 218 230 / .20), transparent 60%); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: 1.25fr .75fr; gap: var(--v-9); align-items: start; padding-bottom: var(--v-9); }
+  .close__inner .v-display { margin-bottom: var(--v-6); }
+  .close__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); margin-top: var(--v-6); }
+  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); padding-top: var(--v-2); }
+  .close__meta b { color: var(--v-ink); font-weight: 600; }
+  .close__tel { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; justify-self: start; margin-bottom: var(--v-2); color: var(--v-ink); }
+  .close__meta .close__tel { color: var(--v-ink); }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-6) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 860px) {
+    .close { min-height: 0; padding-top: clamp(5rem, 12vh, 7rem); }
+    .close__inner { grid-template-columns: 1fr; gap: var(--v-7); padding-bottom: var(--v-8); }
+    .close__tel { font-size: var(--v-t-lg); }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+  <div class="v-grain" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i><span class="bar__mark-long">СТО, Шиномонтаж</span><span class="bar__mark-short">СТО</span></a>
+    <nav class="bar__right" aria-label="Быстрые ссылки">
+      <a class="bar__tel" href="tel:+79020035727">+7 (902) 003-57-27</a>
+      <a class="v-btn v-btn--ghost" href="#ceny">Цены</a>
+      <a class="v-btn" href="#zapis">Записаться</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- 1 · УЗНАВАНИЕ: hero Б, шторка «ворота открываются» -->
+    <section data-v-act="pin" data-v-span="2.4" data-v-drift="#0a0e14" aria-label="СТО и шиномонтаж в Ульяновске – запись по телефону">
+      <div data-v-stage>
+        <div class="v-layer hero__layer hero__shut">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/hero-b-m.webp">
+            <img src="assets/hero-b.webp" alt="" width="1920" height="843" fetchpriority="high">
+          </picture>
+        </div>
+        <figure class="v-layer hero__layer hero__gate" data-v-reveal="up" data-v-reveal-at="0 0.45">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+            <img src="assets/hero.webp" alt="" width="1920" height="843" fetchpriority="high">
+          </picture>
+        </figure>
+        <div class="v-scrim hero__veil" aria-hidden="true"></div>
+
+        <div class="v-copy hero__lead" data-v-cue="0 1 0 0">
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Шиномонтаж и СТО в Ульяновске – запись по телефону</h1>
+          <p class="v-lede">Позвоните и договоритесь о времени: мастер сразу возьмётся за работу. Московское шоссе, 78Г.</p>
+          <div class="hero__cta">
+            <a class="v-btn" href="#zapis">Записаться</a>
+            <a class="v-btn v-btn--ghost" href="#ceny">Цены</a>
+          </div>
+        </div>
+
+        <aside class="hero__badge" aria-label="Часы работы и адрес">
+          <b>Пн–Пт 09:00–19:00<br>Сб 10:00–17:00</b>
+          <span>Воскресенье – выходной<br>Московское шоссе, 78Г</span>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2 · НАПРЯЖЕНИЕ: сезонная шкала (фирменный ход) -->
+    <section data-v-act="pin" data-v-span="2.4" data-v-drift="#0e1420" id="sezon" aria-label="Когда переобуваться">
+      <div data-v-stage>
+        <div class="season">
+          <div class="season__copy">
+            <div data-v-cue="0 0.34 0 0.04">
+              <h2 class="v-display v-display--md">Осень. Ночью уже +7</h2>
+              <p class="v-body">Когда среднесуточная температура опускается до <b>+7 °C</b>, летняя резина дубеет и тормозной путь растёт. Это и есть сигнал переобуваться, а не первый снег. В сезон лучше <b>позвонить заранее</b> и договориться о времени.</p>
+            </div>
+            <div data-v-cue="0.32 0.68 0.04 0.04">
+              <h2 class="v-display v-display--md">Зима. Давление и проколы</h2>
+              <p class="v-body">На морозе давление в шинах падает: <b>проверьте давление</b> и позвоните, если поймали прокол или колесо сильно спустило. В отзыве Ирина пишет, что мастер помог быстро, хотя колесо было сильно спущено.</p>
+            </div>
+            <div data-v-cue="0.66 1 0.04 0">
+              <h2 class="v-display v-display--md">Весна. Устойчивые +7</h2>
+              <p class="v-body">Возвращаем лето, когда плюс держится и днём, и ночью. Чтобы не терять время в сезон, <b>позвоните и договоритесь о времени</b> – в отзывах пишут, что запись заранее экономит время.</p>
+            </div>
+          </div>
+
+          <div class="season__thr" aria-hidden="true">
+            <span class="big">+7°</span>
+            <span class="v-label">порог переобувки, среднесуточная</span>
+          </div>
+
+          <div class="scale" aria-hidden="true">
+            <div class="scale__line"></div>
+            <div class="scale__fill"></div>
+            <ul class="scale__months">
+              <li data-m="Сен" data-s="С"></li><li data-m="Окт" data-s="О"></li><li data-m="Ноя" data-s="Н"></li><li data-m="Дек" data-s="Д"></li><li data-m="Янв" data-s="Я"></li><li data-m="Фев" data-s="Ф"></li><li data-m="Мар" data-s="М"></li><li data-m="Апр" data-s="А"></li><li data-m="Май" data-s="М"></li>
+            </ul>
+            <div class="scale__mark"></div>
+          </div>
+
+          <div class="season__after">
+            <a class="v-btn" href="#zapis" data-v-cue="0.7 1 0.05 0">Записаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ВЫБОР: услуги и цены -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#0a0e14" id="ceny" aria-label="Услуги и цены">
+      <div class="v-wrap services">
+        <div class="v-stack" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--lg">Диагностика 500 ₽, СТО и шиномонтаж 200 ₽</h2>
+          <p class="v-body v-soft">Это цены с карточки на Яндекс.Картах – они давно не обновлялись, поэтому остальные работы уточняйте по телефону. Скажите марку машины и что нужно сделать – сориентируем по стоимости до приезда.</p>
+
+          <div class="tariff" role="table" aria-label="Основные работы и цены">
+            <div class="tariff__row tariff__row--head" role="row"><span role="columnheader">Работа</span><span role="columnheader">Что входит</span><span role="columnheader">Цена</span></div>
+            <div class="tariff__row" role="row"><span role="cell">Диагностика</span><span class="what" role="cell">Ремонт и обслуживание</span><span class="price" role="cell">500 ₽</span></div>
+            <div class="tariff__row" role="row"><span role="cell">СТО и шиномонтаж</span><span class="what" role="cell">Ремонт подвески, рулевого механизма, замена навесного оборудования и тех. жидкостей. Шиномонтаж, 1 шт.</span><span class="price" role="cell">200 ₽</span></div>
+            <div class="tariff__row" role="row"><span role="cell">Шиномонтаж по радиусу</span><span class="what" role="cell">Легковые и кроссоверы – скажите радиус колёс и модель шины</span><span class="none price" role="cell">уточнить</span></div>
+            <div class="tariff__row" role="row"><span role="cell">Балансировка и правка дисков</span><span class="what" role="cell">Балансировка колёс, правка литых дисков</span><span class="none price" role="cell">уточнить</span></div>
+            <div class="tariff__row" role="row"><span role="cell">Ремонт камер и порезов</span><span class="what" role="cell">Ремонт камер любого размера, ремонт боковых порезов</span><span class="none price" role="cell">уточнить</span></div>
+          </div>
+          <p class="services__incl"><b>Важно:</b> цены на Картах помечены «Давно не обновлялось». Точную стоимость назовём по телефону – до приезда.</p>
+
+          <ul class="services__list">
+            <li><h3>Ремонт подвески и рулевого механизма</h3><p>Указан в описании услуги «СТО и шиномонтаж» на карточке. Диагностика покажет, что именно требует ремонта.</p><span class="price">уточнить</span></li>
+            <li><h3>Замена навесного оборудования и тех. жидкостей</h3><p>Тоже в описании услуги на карточке: скажите, что нужно заменить, – назовём стоимость по телефону.</p><span class="price">уточнить</span></li>
+            <li><h3>Замена масла в ДВС, КПП, АКПП</h3><p>Указана на вывеске у входа. Актуальность и цену уточните по телефону.</p><span class="price">уточнить</span></li>
+            <li><h3>Ремонт KIA / Hyundai полного привода</h3><p>Указан на вывеске у входа. Уточните, берут ли вашу модель и какой объём работ нужен.</p><span class="price">уточнить</span></li>
+            <li><h3>Сварочные работы и запчасти на иномарки</h3><p>Указаны на вывеске у входа. Наличие деталей и стоимость уточните по телефону.</p><span class="price">уточнить</span></li>
+          </ul>
+        </div>
+        <figure class="services__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.45">
+          <img src="assets/stack.webp" alt="Набор инструментов на стеллаже в боксе СТО" width="1200" height="1600" loading="lazy" decoding="async">
+          <figcaption>Бокс на Московском шоссе, 78Г – фото владельца с карточки</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4 · ДОКАЗАТЕЛЬСТВО: как проходит -->
+    <section data-v-act="pin" data-v-span="2.8" data-v-drift="#0d121a" aria-label="Как проходит визит">
+      <div data-v-stage>
+        <div class="v-layer steps__img" data-v-parallax="-0.5">
+          <img src="assets/balance.webp" alt="" width="1920" height="843" loading="lazy" decoding="async">
+        </div>
+        <div class="v-scrim v-scrim--lead" aria-hidden="true"></div>
+        <div class="v-copy v-copy--lead steps__copy" data-v-cue="0 0.28 0 0.05">
+          <span class="v-label">Шаг 1</span>
+          <h2 class="v-display v-display--lg">Позвонили и договорились о времени</h2>
+        </div>
+        <div class="v-copy v-copy--lead steps__copy" data-v-cue="0.27 0.53 0.05 0.05">
+          <span class="v-label">Шаг 2</span>
+          <h2 class="v-display v-display--lg">Приехали – мастер сразу берётся за работу</h2>
+        </div>
+        <div class="v-copy v-copy--lead steps__copy" data-v-cue="0.52 0.78 0.05 0.05">
+          <span class="v-label">Шаг 3</span>
+          <h2 class="v-display v-display--lg">Смотрим, что нужно сделать: шиномонтаж, балансировка, ремонт подвески или замена жидкостей</h2>
+        </div>
+        <div class="v-copy v-copy--lead steps__copy" data-v-cue="0.77 1 0.05 0">
+          <span class="v-label">Шаг 4</span>
+          <h2 class="v-display v-display--lg">Проверили – можно ехать</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ДОВЕРИЕ: отзывы с Яндекс.Карт (только настоящие) -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#0a0e14" id="otzyvy" aria-label="Отзывы с Яндекс.Карт">
+      <div class="v-wrap reviews">
+        <div class="reviews__head" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--md">Что пишут на Яндекс.Картах</h2>
+          <div class="reviews__rating">
+            <span class="reviews__num v-nums">5,0</span>
+            <span class="reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span>
+            <span class="v-soft">37 отзывов</span>
+            <a href="https://yandex.ru/maps/org/sto_shinomontazh/30555337209/" rel="noopener">Читать все отзывы</a>
+          </div>
+        </div>
+        <ul class="reviews__list" data-v-in data-v-stagger="90">
+          <li class="reviews__item reviews__item--big">
+            <p class="reviews__text">«Отличный сервис! Мастер очень быстро мне помог, колесо очень сильно спущено было»</p>
+            <p class="reviews__meta"><b>Ирина</b> · 10 октября · <span class="reviews__stars reviews__stars--sm" style="--r: 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">«Приезжаю на этот шиномонтаж уже третий год подряд. Можно записаться заранее, чтобы сэкономить время»</p>
+            <p class="reviews__meta"><b>Дмитрий Старчиков</b> · 8 ноября · <span class="reviews__stars reviews__stars--sm" style="--r: 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">«Переобули машину быстро, при этом всё сделали аккуратно»</p>
+            <p class="reviews__meta"><b>Екатерина З.</b> · 8 ноября · <span class="reviews__stars reviews__stars--sm" style="--r: 5"></span></p>
+          </li>
+        </ul>
+        <p class="reviews__fact" data-v-in data-v-in-self>Отзывы скопированы с карточки на Яндекс.Картах без правок. Рейтинг и число отзывов – на 15 декабря 2026.</p>
+      </div>
+    </section>
+
+    <!-- 6 · ОБЕЩАНИЕ: что отмечают клиенты -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#0d121a" aria-label="Что отмечают клиенты">
+      <div class="v-wrap promise">
+        <figure class="promise__fig" data-v-reveal="left" data-v-reveal-at="0.15 0.5">
+          <img src="assets/wheel-900.webp" alt="Колесо на диске" width="900" height="1210" loading="lazy" decoding="async">
+        </figure>
+        <div class="v-stack" data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">Что отмечают клиенты</h2>
+          <ul class="promise__facts">
+            <li><strong>Быстро помогают с колесом</strong><span>«Мастер очень быстро мне помог, колесо очень сильно спущено было» – Ирина, 10 октября.</span></li>
+            <li><strong>Можно записаться заранее</strong><span>«Приезжаю на этот шиномонтаж уже третий год подряд. Можно записаться заранее, чтобы сэкономить время» – Дмитрий Старчиков, 8 ноября.</span></li>
+            <li><strong>Переобувают быстро и аккуратно</strong><span>«Переобули машину быстро, при этом всё сделали аккуратно» – Екатерина З., 8 ноября.</span></li>
+            <li><strong>Рейтинг 5,0 из 5 на Яндекс.Картах</strong><span>37 отзывов: время ожидания – 100 % положительных, ремонт – 93 %, персонал – 90 %, шиномонтаж – 88 %.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · ДЕЙСТВИЕ: запись по телефону -->
+    <section data-v-act="flow" data-v-drift="#0a0e14" id="zapis" aria-label="Записаться">
+      <div class="close" data-v-spotlight>
+        <div class="close__inner">
+          <div data-v-in data-v-stagger="80">
+            <h2 class="v-display v-display--lg">Запишитесь по телефону</h2>
+            <p class="v-body v-soft">Позвоните: скажите, когда удобно, и договоритесь о времени. Заодно ответим на вопросы и назовём цену до приезда.</p>
+            <div class="close__cta">
+              <a class="v-btn" href="tel:+79020035727">Позвонить</a>
+            </div>
+          </div>
+          <div class="close__meta" data-v-in data-v-stagger="60">
+            <a class="close__tel" href="tel:+79020035727">+7 (902) 003-57-27</a>
+            <span><b>Московское шоссе, 78Г</b>, Ульяновск</span>
+            <span>Пн–Пт 09:00–19:00 · Сб 10:00–17:00 · Вс выходной</span>
+            <span>Звоните в рабочие часы</span>
+          </div>
+        </div>
+        <footer class="foot">
+          <span>СТО, Шиномонтаж · Ульяновск</span>
+          <span>Шиномонтаж, диагностика, ремонт подвески и рулевого механизма</span>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: подложка после 40 px прокрутки, чтобы текст секций не просвечивал.
+  (function () {
+    var bar = document.querySelector('.bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  // Фирменный ход: месяцы на шкале подсвечиваются по мере прогресса акта.
+  (function () {
+    var act = document.getElementById('sezon'), months = act.querySelectorAll('.scale__months li');
+    var last = -1, live = false;
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var n = Math.round(p * (months.length - 1));
+      if (n !== last) { last = n; months.forEach(function (m, i) { m.classList.toggle('is-past', i <= n); }); }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    tick();
+  })();
+</script>
+</body>
+</html>
